@@ -2,9 +2,9 @@ fastapi
 uvicorn[standard]
 sqlalchemy
 python-multipart
-opencv-python
 numpy
 pillow
 python-dotenv
-dlib
-face_recognition
+Click
+dlib-bin
+face_recognition_models
