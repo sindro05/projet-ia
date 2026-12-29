@@ -5,5 +5,3 @@ joblib
 pandas
 scikit-learn
 numpy
-dlib
-face_recognition
